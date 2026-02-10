@@ -1,0 +1,20 @@
+{
+  "name": "@matcha/radius-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "node -e \"console.log('no tests for radius-bridge')\""
+  },
+  "dependencies": {
+    "@matcha/shared": "0.1.0",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "typescript": "^5.6.3"
+  }
+}

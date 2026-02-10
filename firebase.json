@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "source": "services/firebase-functions"
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
